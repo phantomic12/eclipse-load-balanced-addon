@@ -1,0 +1,14 @@
+{
+  "timestamp": 1795904165,
+  "mode": "search",
+  "results": [
+    {
+      "url": "https://eclipse-backend.phantomic12.workers.dev",
+      "healthy": true,
+      "mode": "search",
+      "message": "41 tracks",
+      "response_time_ms": 7120,
+      "timestamp": 1795904165
+    }
+  ]
+}
