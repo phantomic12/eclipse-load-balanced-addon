@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796062878,
+  "timestamp": 1796173908,
   "mode": "stream",
   "results": [
     {
@@ -7,8 +7,8 @@
       "healthy": true,
       "mode": "stream",
       "message": "hardcoded: stream url present | search-then-stream: resolved stream for ia_music_FREE_background_music_dhalius",
-      "response_time_ms": 8350,
-      "timestamp": 1796062878
+      "response_time_ms": 7860,
+      "timestamp": 1796173908
     }
   ]
 }
