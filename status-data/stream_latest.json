@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796668036,
+  "timestamp": 1796751580,
   "mode": "stream",
   "results": [
     {
@@ -7,8 +7,8 @@
       "healthy": true,
       "mode": "stream",
       "message": "hardcoded: stream url present | search-then-stream: no IA tracks in search results",
-      "response_time_ms": 12480,
-      "timestamp": 1796668036
+      "response_time_ms": 12760,
+      "timestamp": 1796751580
     }
   ]
 }
