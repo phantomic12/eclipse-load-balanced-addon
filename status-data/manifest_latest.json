@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796683727,
+  "timestamp": 1796716651,
   "mode": "manifest",
   "results": [
     {
@@ -7,8 +7,8 @@
       "healthy": true,
       "mode": "manifest",
       "message": "ok",
-      "response_time_ms": 350,
-      "timestamp": 1796683727
+      "response_time_ms": 100,
+      "timestamp": 1796716651
     }
   ]
 }
